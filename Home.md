@@ -1,4 +1,4 @@
-# # Welcome to the YupLand wiki!
+![](https://avatars.mds.yandex.net/i?id=e831634270f0ee1c10a36a8b8b7a01c8_l-8210344-images-thumbs&n=13)# # Welcome to the YupLand wiki!
 
 ## Общая структура документации проекта
 
