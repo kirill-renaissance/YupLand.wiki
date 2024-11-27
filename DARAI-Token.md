@@ -1,6 +1,6 @@
 Основная монета в Юпленде - DarAi (**`darai.tkn.near`**)
 
-total supply: 108 млрд.
+`Total supply: 108 млрд.`
 
 ### Фонды распределения DARAI
 1. Маркетинг: **`darai_marketing.near`** (маркетинг)
@@ -16,11 +16,11 @@ total supply: 108 млрд.
 6 - 30%
 
 7 - 20% с ежемесячным разлоком в течении 2ух лет
-
+***
 Ссылки:
-RefFinance - https://app.ref.finance/swap/#darai.tkn.near|near
+RefFinance - `https://app.ref.finance/swap/#darai.tkn.near|near`
 
-DexTools - https://www.dextools.io/app/en/near/pair-explorer/5123?t=1727336035872
+DexTools - `https://www.dextools.io/app/en/near/pair-explorer/5123?t=1727336035872`
 
 НУЖНО БОЛЕЕ ПОДРОБНОЕ ОПИСАНИЕ
 ФОНДЫ РАСПРЕДЕЛЯЮТСЯ РУКАМИ
